@@ -1,4 +1,4 @@
 Nama: (isi nama)
 Kelas: (isi kelas)
 Hobi: (isi hobi)
-Skills: Belajar Git
+Skills: Git dasar
